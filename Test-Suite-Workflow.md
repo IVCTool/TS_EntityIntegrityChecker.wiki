@@ -14,6 +14,7 @@ The SuT needs to connect to the federation and publish every entity in the scena
 
 The test flow is the same for each TestCase and is described in figure 1:
  
+
 Figure 1: Data flow during a test
 1) An operator starts the TestCase using the GUI or the UI then the TestRunner executes the TestCase.
 2) TestRunner registers the subscription to BaseEntity and the following attributes: EntityIdentifier, EntityType and Spatial.
