@@ -12,3 +12,6 @@ Acceleration	Metre per second²	+/- 0.001 m/s²
 Angular Velocity	Radian per second	+/- 10⁻⁴ radians (0.0057 degrees) per second
 
 IMPORTANT : These thresholds can be modified through the TcParam.json file if desired. In the case that no threshold parameters have been set, these values are hard-coded as default.
+
+NOTE: As a WIP, the orientationStruct and the velocityVector creation from .csv files is not yet fully ready and verified. Making sure the conversion from heading, elevation angle and speed to an X,Y,Z vector as well as the orientation transfer are properly done without introducing noticeable errors is of paramount importance. The result of the integrity check of this parameter is therefore not included in the final verdict.
+
