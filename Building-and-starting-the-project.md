@@ -3,7 +3,7 @@
 First, follow the instructions to install the [IVCT Framework](https://github.com/MSG134/IVCT_Framework) if it is not already done. Make sure the compiled files are present on the local m2 repository as this project is dependent on them. It might be necessary to modify the files from IVCT_Framework in order to properly link the 
 
 In the IVCT_Framework folder:
-gradlew clean  
+gradlew clean
 gradlew build  
 gradlew install 
 
@@ -20,10 +20,10 @@ You can then build the TestSuite itself, as the necessary dependencies are now i
 gradlew build
 gradlew install
 
-It is important to copy and paste some files to the IVCT\_Framework RuntimeConfig folder.
+ - It is important to copy and paste the IVCT\_Framework RuntimeConfig folder.
  - TS\_EntityIntegrityChecker/build/install/TS\_EntityIntegrityChecker/ folder needs to be copied into IVCT\_Framework\_RuntimeConfig/TestSuites/
- - if you modified any element in the EntityAgent/src/main/resources/ folder, copy them into RuntimeConfig/IVCTsut/EntityAgent/resources/
  - Then set the rtiHostName in IVCT’s RuntimeConfig/EntityAgent/TS_EntityIntegrityChecker/TcParam.json
+ - If you are using the SiSuT (Agent), then its RuntimeConfig/IVCTsut/WeaponFireAgent/resources/config/config.properties must be set with proper values.
 
 The badge and the SuT information should have been copied from the TestSuite to the IVCT_Framework'S RuntimeConfig.
 The SuT and the IVCTtest use the same scenario document and are both connected to the same federation. The SuT has the capability to create the entities as requested in the .csv scenario.
