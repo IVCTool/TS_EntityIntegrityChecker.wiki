@@ -9,9 +9,16 @@ In the IVCT_Framework folder:
 
 The same steps then need to be performed for the Model & Encoders project, available at https://github.com/MSG134/Models-Encoders
 
+When these dependencies are taken care of, you must then setup the Pitch dependencies for the EntityIntegrityChecker.
+
+Make sure the IVCT_HLA_BaseEntity/IVCT_HLA_BaseEntity.gradle, EntityAgent/EntityAgent.gradle and TS_EntityIntegrityChecker/TS_EntityIntegrityChecker.gradle "compileOnly files" and "runtime fileTree" values point to your installation of pRTI (or other RTI) by removing the IEEE1516e dependencies:
+![Remove](https://github.com/IVCTool/models-encoders/blob/master/removeLine.png) 
+and replacing them with Pitch dependencies: 
+![Add](https://github.com/IVCTool/models-encoders/blob/master/image.png) 
+
 You can then build the TestSuite itself, as the necessary dependencies are now installed. In the TestSuite folder:
-./gradlew build  
-./gradlew install 
+./gradlew build
+./gradlew install
 
 It is important to copy and paste some files to the IVCT\_Framework RuntimeConfig folder.
  - TS\_EntityIntegrityChecker/build/install/TS\_EntityIntegrityChecker/ folder needs to be copied into IVCT\_Framework\_RuntimeConfig/TestSuites/
