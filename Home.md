@@ -8,7 +8,7 @@ For this test suite, the conformance statement is a comma separated values (CSV)
 The different folders contained in this project refer to different capabilities and features. Refer to this section for a description of each.
 
 ## EntityAgent
-Contains the SiSuT project. The list of published entities comes from a .csv file refered in src/main/resources/config/config.properties. This project contains dependencies to the model-encoders project.
+Contains the SiSuT project. The list of published entities comes from a .csv file referred in src/main/resources/config/config.properties. This project contains dependencies to the model-encoders project.
 
 ## RuntimeConfig
 The folder RuntimeConfig contains the required configuration to run the testcases using the IVCT test runner. "Installing" the capabilities of this TestSuite is done by compiling and building the project and copying the resulting compiled files to the IVCT_Framework RuntimeConfig folder. The copied tests then become available for startup through the TestEngine when the proper configurations files (as .json) are also copied to the RuntimeConfig.
