@@ -7,7 +7,7 @@ gradlew clean
 gradlew build  
 gradlew install 
 
-The same steps then need to be performed for the Model & Encoders project, available at https://github.com/MSG134/Models-Encoders
+The same steps then need to be performed for the Models & Encoders project, available at https://github.com/MSG134/Models-Encoders
 
 When these dependencies are taken care of, you must then setup the Pitch dependencies for the EntityIntegrityChecker.
 
