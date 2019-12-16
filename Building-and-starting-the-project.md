@@ -3,9 +3,9 @@
 First, follow the instructions to install the [IVCT Framework](https://github.com/MSG134/IVCT_Framework) if it is not already done. Make sure the compiled files are present on the local m2 repository as this project is dependent on them. It might be necessary to modify the files from IVCT_Framework in order to properly link the 
 
 In the IVCT_Framework folder:
-./gradlew clean  
-./gradlew build  
-./gradlew install 
+gradlew clean  
+gradlew build  
+gradlew install 
 
 The same steps then need to be performed for the Model & Encoders project, available at https://github.com/MSG134/Models-Encoders
 
@@ -17,16 +17,19 @@ and replacing them with Pitch dependencies:
 ![Add](https://github.com/IVCTool/models-encoders/blob/master/image.png) 
 
 You can then build the TestSuite itself, as the necessary dependencies are now installed. In the TestSuite folder:
-./gradlew.bat build
-./gradlew.bat install
+gradlew build
+gradlew install
 
 It is important to copy and paste some files to the IVCT\_Framework RuntimeConfig folder.
  - TS\_EntityIntegrityChecker/build/install/TS\_EntityIntegrityChecker/ folder needs to be copied into IVCT\_Framework\_RuntimeConfig/TestSuites/
  - if you modified any element in the EntityAgent/src/main/resources/ folder, copy them into RuntimeConfig/IVCTsut/EntityAgent/resources/
+ - Then set the rtiHostName in IVCT’s RuntimeConfig/EntityAgent/TS_EntityIntegrityChecker/TcParam.json
 
 The badge and the SuT information should have been copied from the TestSuite to the IVCT_Framework'S RuntimeConfig.
 The SuT and the IVCTtest use the same scenario document and are both connected to the same federation. The SuT has the capability to create the entities as requested in the .csv scenario.
 
 The environment variable IVCT\_CONF must point to the RuntimeConfig folder.
+
+
 
 At this point, everything should now be ready to be started from the UI project communicating with the TC.exec project.
