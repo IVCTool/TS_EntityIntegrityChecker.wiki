@@ -17,8 +17,8 @@ and replacing them with Pitch dependencies:
 ![Add](https://github.com/IVCTool/models-encoders/blob/master/image.png) 
 
 You can then build the TestSuite itself, as the necessary dependencies are now installed. In the TestSuite folder:
-./gradlew build
-./gradlew install
+./gradlew.bat build
+./gradlew.bat install
 
 It is important to copy and paste some files to the IVCT\_Framework RuntimeConfig folder.
  - TS\_EntityIntegrityChecker/build/install/TS\_EntityIntegrityChecker/ folder needs to be copied into IVCT\_Framework\_RuntimeConfig/TestSuites/
