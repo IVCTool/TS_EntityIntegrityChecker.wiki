@@ -20,7 +20,7 @@ You can then build the TestSuite itself, as the necessary dependencies are now i
 gradlew build
 gradlew install
 
- - It is important to copy and paste the IVCT\_Framework RuntimeConfig folder.
+ - It is important to copy and paste the TS/RuntimeConfig files to the IVCT_Framework RuntimeConfig folder without overwriting.
  - TS\_EntityIntegrityChecker/build/install/TS\_EntityIntegrityChecker/ folder needs to be copied into IVCT\_Framework\_RuntimeConfig/TestSuites/
  - Then set the rtiHostName in IVCT’s RuntimeConfig/EntityAgent/TS_EntityIntegrityChecker/TcParam.json
  - If you are using the SiSuT (Agent), then its RuntimeConfig/IVCTsut/WeaponFireAgent/resources/config/config.properties must be set with proper values.
