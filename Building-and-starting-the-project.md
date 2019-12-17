@@ -23,7 +23,7 @@ gradlew install
  - It is important to copy and paste the TS/IVCT_Runtime contents to the IVCT_Framework/RuntimeConfig folder without overwriting.
  - TS\_EntityIntegrityChecker/build/install/TS\_EntityIntegrityChecker/ folder needs to be copied into IVCT\_Framework\_RuntimeConfig/TestSuites/
  - Then set the rtiHostName in IVCT’s RuntimeConfig/EntityAgent/TS_EntityIntegrityChecker/TcParam.json
- - If you are using the SiSuT (Agent), then its RuntimeConfig/IVCTsut/WeaponFireAgent/resources/config/config.properties must be set with proper values.
+ - If you are using the SiSuT (Agent), then its RuntimeConfig/IVCTsut/EntityAgent/resources/config/config.properties must be set with proper values.
 
 The badge and the SuT information should have been copied from the TestSuite to the IVCT_Framework'S RuntimeConfig.
 The SuT and the IVCTtest use the same scenario document and are both connected to the same federation. The SuT has the capability to create the entities as requested in the .csv scenario.
